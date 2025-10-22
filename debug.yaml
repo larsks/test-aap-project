@@ -1,0 +1,5 @@
+- hosts: localhost
+  gather_facts: false
+  tasks:
+    - ansible.builtin.pause:
+        seconds: 1800
